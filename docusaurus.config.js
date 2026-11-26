@@ -20,14 +20,14 @@ const config = {
   },
 
   // Set the production url of your site here
-  url: 'https://a94121.github.io',
+  url: 'https://pmsantos-ualg.github.io',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
   baseUrl: '/dokku/',
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
-  organizationName: 'a94121', // Usually your GitHub org/user name.
+  organizationName: 'pmsantos-ualg', // Usually your GitHub org/user name.
   projectName: 'dokku', // Usually your repo name.
 
   trailingSlash: false,

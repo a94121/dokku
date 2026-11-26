@@ -31,6 +31,7 @@ const config = {
   projectName: 'dokku', // Usually your repo name.
 
   trailingSlash: false,
+  //ffffff
 
   onBrokenLinks: 'throw',
 
